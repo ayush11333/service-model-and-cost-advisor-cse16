@@ -48,7 +48,7 @@ instances needed(h) = max(minInstances, ceil(requests_per_sec(h) ÷ (instance_ca
 
 ## 3. Technical Architecture
 
-![CloudWise Architecture Diagram](./docs/architecture.svg)
+![CloudWise Architecture Diagram](./docs/architecture.png)
 
 | Layer | Technology & Hosting | Service Model | Why this choice |
 |---|---|---|---|
@@ -170,7 +170,8 @@ Accepts `{ "text": "plain English description" }` and returns a structured workl
 - **Health Endpoint:** `https://<your-vercel-app>.vercel.app/health` *(update after deploying)*
 - **GitHub Repository:** `https://github.com/ayush11333/service-model-and-cost-advisor-cse16`
 - **Demo Video (2–3 min):** `https://<unlisted-youtube-or-drive-link>` *(add before submitting)*
-- **Architecture Diagram:** [`docs/architecture.svg`](./docs/architecture.svg) *(also export to PNG if uploading to the form)*
+- **Architecture Diagram:** [`docs/architecture.png`](./docs/architecture.png) *(also available as vector [`docs/architecture.svg`](./docs/architecture.svg))*
+- **Demo Video Script & Viva Prep:** [`docs/DEMO_SCRIPT.md`](./docs/DEMO_SCRIPT.md)
 
 ---
 

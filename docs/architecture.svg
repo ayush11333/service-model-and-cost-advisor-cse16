@@ -149,15 +149,18 @@
 
   <!-- Arrows -->
   <line x1="254" y1="295" x2="328" y2="295" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
-  <text x="291" y="286" fill="#334155" font-size="10" font-weight="600" text-anchor="middle">HTTPS</text>
+  <rect x="261" y="274" width="40" height="15" rx="4" fill="#f8fafc"/>
+  <text x="281" y="285" fill="#334155" font-size="10" font-weight="600" text-anchor="middle">HTTPS</text>
 
   <line x1="555" y1="315" x2="576" y2="315" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowBlue)"/>
 
   <line x1="803" y1="300" x2="882" y2="255" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
-  <text x="844" y="264" fill="#059669" font-size="10" font-weight="700" text-anchor="middle">SQL / SSL</text>
+  <rect x="828" y="282" width="54" height="16" rx="4" fill="#f8fafc"/>
+  <text x="855" y="294" fill="#059669" font-size="10" font-weight="700" text-anchor="middle">SQL / SSL</text>
 
   <line x1="803" y1="428" x2="882" y2="438" stroke="#d97706" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrow)"/>
-  <text x="845" y="422" fill="#b45309" font-size="9.5" font-weight="600" text-anchor="middle">Optional</text>
+  <rect x="831" y="410" width="48" height="15" rx="4" fill="#f8fafc"/>
+  <text x="855" y="421" fill="#b45309" font-size="9.5" font-weight="600" text-anchor="middle">Optional</text>
 
   <line x1="565" y1="575" x2="565" y2="546" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)"/>
   <text x="580" y="564" fill="#0284c7" font-size="10" font-weight="600">CI/CD Build &amp; Commit SHA</text>
