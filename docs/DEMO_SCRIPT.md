@@ -5,7 +5,7 @@
 ### 0:00 – 0:25 · Intro & Live Health Check
 - Show the live deployed **CloudWise** homepage.
 - Open `/health` in a new tab and point out the exact JSON:
-  `{ "roll_no": "<YOUR_ROLL_NO>", "problem": 2, "commit": "<7-char-sha>" }`
+  `{ "roll_no": "2500320100382", "problem": 2, "commit": "<7-char-sha>" }`
 - Briefly state: *"CloudWise is my Problem 2 submission for Cloud Hackathon 2026 — it recommends a service model and deployment model, compares ABES Cloud costs, and simulates 24-hour elasticity."*
 
 ### 0:25 – 0:55 · Workload Form & AI Bonus

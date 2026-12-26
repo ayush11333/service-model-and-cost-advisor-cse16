@@ -3,8 +3,8 @@
 ## 1. Project Overview
 
 - **Project name:** CloudWise
-- **Student name:** Ayush (`ayush11333`)
-- **University roll number:** `YOUR_ROLL_NO` *(set `ROLL_NO` env var before deploying)*
+- **Student name:** Ayush Singh Yadav (`ayush11333`)
+- **University roll number:** `2500320100382`
 - **Problem chosen:** Problem 2 — CloudWise (A service-model and cost advisor)
 - **Summary:** Recommends cloud service and deployment models, compares simulated costs, and models 24-hour elasticity.
 
@@ -124,7 +124,7 @@ Open [http://localhost:3000](http://localhost:3000).
 #### `GET /health` (mandatory evaluator endpoint — also aliased at `GET /api/health`)
 Returns:
 ```json
-{ "roll_no": "2300320100147", "problem": 2, "commit": "a1b2c3d" }
+{ "roll_no": "2500320100382", "problem": 2, "commit": "a1b2c3d" }
 ```
 
 #### `POST /api/estimate`
